@@ -1,0 +1,65 @@
+.single-flag {
+    max-height: 50px;
+    max-width: 100px;
+}
+
+.single-country-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.countries-list {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    max-height: 10000px;
+}
+
+.country-flag-name {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    margin-bottom: -25px;
+}
+
+.country-flags {
+    max-width: 50px;
+}
+
+li {
+    list-style: none;
+}
+
+.africa {
+    color: #5574c0;
+}
+
+.europe {
+    color: #fdd335;
+}
+
+.asia {
+    color: #d04e5b;
+}
+
+.oceania {
+    color: #a553b9;
+}
+
+.north-america {
+    color: #4c814b;
+}
+
+.south-america {
+    color: #69c386;
+}
+
+.antarctica {
+    color: #676767;
+}
